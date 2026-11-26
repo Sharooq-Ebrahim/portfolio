@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#111214"/>
+  <path d="M72 113H1128M72 529H1128" stroke="#ffffff" stroke-opacity=".15"/>
+  <g font-family="Arial, sans-serif">
+    <text x="72" y="77" fill="#f2f2f0" font-size="24" font-weight="700">Sharooq N.E</text>
+    <text x="1128" y="75" fill="#a9b1aa" text-anchor="end" font-size="17">FULL-STACK SOFTWARE ENGINEER</text>
+    <text x="68" y="267" fill="#f2f2f0" font-size="83" letter-spacing="-4">Sharooq N.E</text>
+    <text x="72" y="365" fill="#f2f2f0" font-size="45" letter-spacing="-1">I build what you see,</text>
+    <text x="72" y="430" fill="#f1a496" font-size="45" letter-spacing="-1">and what makes it work.</text>
+    <text x="72" y="578" fill="#aab2ac" font-size="20">Go / React / TypeScript</text>
+    <text x="1128" y="578" fill="#aab2ac" text-anchor="end" font-size="20">Kochi, India</text>
+  </g>
+</svg>

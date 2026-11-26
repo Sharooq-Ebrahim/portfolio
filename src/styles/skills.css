@@ -1,0 +1,71 @@
+.skill-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skill-link {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 44px;
+  padding: 5px 2px;
+  border-radius: 3px;
+  color: var(--secondary);
+  font-size: 14px;
+  line-height: 1.5;
+  transition: color 180ms ease;
+}
+
+.skill-mark {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  flex: 0 0 22px;
+  color: var(--muted);
+  transition: color 180ms ease;
+}
+
+.skill-brand {
+  background-color: currentColor;
+  mask-image: var(--skill-logo);
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: 19px 19px;
+}
+
+.skill-brand[data-logo="go"] {
+  mask-size: contain;
+}
+
+.skill-link:hover,
+.skill-link:focus-visible {
+  color: var(--ink);
+}
+.skill-link:hover .skill-mark,
+.skill-link:focus-visible .skill-mark {
+  color: color-mix(in srgb, var(--skill-color), white 20%);
+}
+
+@media (hover: none) {
+  .skill-mark {
+    color: color-mix(in srgb, var(--skill-color), white 20%);
+  }
+}
+
+@media (max-width: 767px) {
+  .skill-items {
+    gap: 2px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skill-link,
+  .skill-mark {
+    transition: none;
+  }
+}

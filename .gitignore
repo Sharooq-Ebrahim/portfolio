@@ -1,0 +1,11 @@
+node_modules/
+dist/
+*.local
+*.tsbuildinfo
+.DS_Store
+.vercel/
+.netlify/
+artifacts/
+.env
+.env.*
+!.env.example

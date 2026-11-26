@@ -1,0 +1,116 @@
+.image-preview {
+  margin: 0;
+}
+.image-preview-trigger {
+  display: block;
+  position: relative;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--control-line);
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--surface);
+  cursor: zoom-in;
+  color: var(--ink);
+}
+.image-preview-trigger > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.image-expand {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: 5px;
+  padding: 7px 9px;
+  font-size: 12px;
+}
+.image-preview figcaption {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+  line-height: 1.7;
+}
+.image-dialog {
+  width: min(1150px, calc(100vw - 30px));
+  max-height: calc(100dvh - 30px);
+  margin: auto;
+  padding: 18px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--control-line);
+  border-radius: 4px;
+  overscroll-behavior: contain;
+}
+.image-dialog::backdrop {
+  background: #000c;
+}
+.image-dialog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  font-size: 14px;
+  padding-bottom: 12px;
+}
+.image-dialog-header button {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--control-line);
+  border-radius: 5px;
+  background: transparent;
+}
+.image-dialog > img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100dvh - 180px);
+  object-fit: contain;
+  margin: auto;
+}
+.image-dialog-caption {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 12px;
+}
+.reveal[data-reveal="pending"] {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.reveal[data-reveal="pending"]:focus-within,
+.reveal[data-reveal="visible"] {
+  opacity: 1;
+  transform: none;
+  transition:
+    opacity 0.32s ease var(--reveal-delay, 0s),
+    transform 0.32s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s);
+}
+.reveal[data-reveal="intro"] {
+  animation: reveal-settle 0.32s cubic-bezier(0.22, 1, 0.36, 1)
+    var(--reveal-delay, 0s) both;
+}
+@keyframes reveal-settle {
+  from {
+    transform: translateY(5px);
+  }
+  to {
+    transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .reveal[data-reveal] {
+    opacity: 1;
+    transform: none;
+    animation: none;
+    transition: none;
+  }
+}
